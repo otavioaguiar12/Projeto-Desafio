@@ -7,3 +7,59 @@
 #602540 - FUNDO FORMULARIO LOGIN
 
 #e27bb1; */
+
+*{
+    padding: 0%;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    /* position: absolute; */
+    background-color: #380000;
+    /* font-family:; */
+    display: flex;
+    height: 71px;
+    
+}
+.titulo-header{
+    color:#FF9FC5;
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 6px;
+}
+.nav-header{
+    color: #FF9FC5;
+    margin-top: 6px;
+    margin-left: 1125px;
+    /* padding: 8px; */
+    font-size: 1.1rem;
+   
+
+}
+nav ul{
+    display: flex;
+    /* padding: 30px; */
+    
+}
+nav ul li{
+    padding: 20px;
+    list-style: none;
+}
+.btn-nav{
+    border-radius: 14px;
+    width: 90px;
+    height: 40px;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #D9D9D9;
+}
+
+.img-bnn{
+    position: relative;
+    height: 640px;
+    /* margin-top: -30px; */
+
+
+    
+}
